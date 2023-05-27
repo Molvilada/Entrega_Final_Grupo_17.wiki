@@ -9,3 +9,5 @@ A lo largo de la ejecución de las pruebas, se identificaron un total de 38 inci
 Además, aproximadamente el 20% de las incidencias encontradas, es decir, 9 en total, están relacionadas con la forma en que se muestra la información de los posts o páginas publicadas en el sitio web. Esto incluye aspectos como títulos o contenidos muy largos. Considerando la naturaleza y los objetivos de la aplicación Ghost, también consideramos que estas incidencias son de alta prioridad.
 
 Es crucial abordar rápidamente tanto las incidencias que impiden la publicación de contenido como aquellas relacionadas con la presentación de la información, para garantizar un funcionamiento adecuado y una experiencia óptima para los usuarios.
+
+De igual manera, cada incidencia en un documentación está etiquetada con la prioridad que consideramos adecuada para ser abordada, pero de igual manera es una sugerencia y dejamos a criterio del negocio replantear o no dichas prioridades.
