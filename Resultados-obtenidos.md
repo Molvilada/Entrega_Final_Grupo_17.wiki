@@ -10,4 +10,4 @@ Además, aproximadamente el 20% de las incidencias encontradas, es decir, 9 en t
 
 Es crucial abordar rápidamente tanto las incidencias que impiden la publicación de contenido como aquellas relacionadas con la presentación de la información, para garantizar un funcionamiento adecuado y una experiencia óptima para los usuarios.
 
-De igual manera, cada incidencia en un documentación está etiquetada con la prioridad que consideramos adecuada para ser abordada, pero de igual manera es una sugerencia y dejamos a criterio del negocio replantear o no dichas prioridades.
+De igual manera, cada incidencia en un documentación está etiquetada con la prioridad que consideramos adecuada para ser abordada, pero de igual manera es una sugerencia y dejamos a criterio del negocio y desarrollo replantear o no dichas prioridades.
