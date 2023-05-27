@@ -1,6 +1,6 @@
 # Proceso de pruebas propuesto para las 8 semanas
 
-##Limitaciones
+## Limitaciones
 * El proceso de pruebas se ha realizado sobre ya una herramienta finalizada y con varias versiones disponibles en el mercado.
 * Dependencia de entornos de trabajo con versiones muy desactualizadas o antiguas.
 * No se trabajó en las pruebas sobre el desarrollo de cada uno de los procesos de la herramienta.
